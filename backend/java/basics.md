@@ -1,5 +1,14 @@
 # Основы Java (HashCode, обёртки, авто-боксинг, методы, Scanner, Generics)
 
+## Содержание
+
+- [HashCode()](#hashcode)
+- [Wrapper classes, Autoboxing and Unboxing](#wrapper-classes-autoboxing-and-unboxing)
+- [Происходит ли авто анбоксинг и боксинг, когда тип расширяется например int -> Long, Integer -> long?](#происходит-ли-авто-анбоксинг-и-боксинг-когда-тип-расширяется-например-int---long-integer---long)
+- [Метод / Method](#метод--method)
+- [Класс Scanner](#класс-scanner)
+- [Generics.](#generics)
+
 ### HashCode()
 
 - Перед вызовом `Objects.hash(model, year);` , если хотя бы одна переменная имеет приметивный тип, то она оборачивается в класс Обертку и передается в метод `hash();`

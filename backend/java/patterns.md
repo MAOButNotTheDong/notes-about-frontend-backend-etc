@@ -1,5 +1,17 @@
 # Patterns
 
+## Содержание
+
+- [Observer. Наблюдатель](#observer-наблюдатель)
+- [Decorator](#decorator)
+- [Фабрика (Factory)](#фабрика-factory)
+- [Команда (Command Pattern)](#команда-command-pattern)
+- [Адаптер (Adapter)](#адаптер-adapter)
+- [Фасад (Facade)](#фасад-facade)
+- [Шаблонный метод (Template Method)](#шаблонный-метод-template-method)
+- [Компановщик (Compsite)](#компановщик-compsite)
+- [Состояние (State)](#состояние-state)
+
 ### Observer. Наблюдатель
 
 In this example, the **Observer** pattern lets the text editor object notify other service objects about changes in its state.

@@ -1,5 +1,10 @@
 # Position
 
+## Содержание
+
+- [Fixed](#fixed)
+- [Sticky](#sticky)
+
 [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position)
 
 | Значение | В потоке | Контекст для потомков | Смещение считается от | Участвует в скролле | Типичное использование |

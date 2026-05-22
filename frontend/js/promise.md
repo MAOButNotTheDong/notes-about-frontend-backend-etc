@@ -1,5 +1,10 @@
 # Promise
 
+## Содержание
+
+- [Promise combinators](#promise-combinators)
+- [Отличие `Promise.race` и `Promise.any`](#отличие-promiserace-и-promiseany)
+
 **Promise** — это объект, который представляет **результат асинхронной операции**,
 
 который будет доступен **позже**.

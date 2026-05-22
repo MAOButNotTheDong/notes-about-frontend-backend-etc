@@ -1,5 +1,12 @@
 # Hibernate: жизненный цикл сущности (статусы, persist/save, cascade, get/load)
 
+## Содержание
+
+- [Detached состояние. Modifying detached objects](#detached-состояние-modifying-detached-objects)
+- [Различия методов persist() и save()](#различия-методов-persist-и-save)
+- [Каскадные изменения](#каскадные-изменения)
+- [get() и load()](#get-и-load)
+
 [Hibernate Entity Lifecycle](https://www.baeldung.com/hibernate-entity-lifecycle)
 
 - Другая картинка

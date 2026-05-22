@@ -1,5 +1,13 @@
 # Архитектура
 
+## Содержание
+
+- [Worker Node Components](#worker-node-components)
+- [Labels](#labels)
+- [ReplicaSets](#replicasets)
+- [Deployments](#deployments)
+- [DaemonSets](#daemonsets)
+
 - One or more **control plane** nodes
 - One or more **worker** nodes (optional, but recommended).
 

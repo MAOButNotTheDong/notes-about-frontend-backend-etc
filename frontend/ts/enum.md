@@ -1,5 +1,11 @@
 # Enum vs const object (`as const`)
 
+## Содержание
+
+- [1️⃣ `enum`](#1-enum)
+- [2️⃣ `const enum`](#2-const-enum)
+- [3️⃣ `as const` объект (современный подход)](#3-as-const-объект-современный-подход)
+
 ## 1️⃣ `enum`
 
 ```tsx

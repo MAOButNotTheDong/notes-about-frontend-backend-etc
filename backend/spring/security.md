@@ -1,5 +1,10 @@
 # Spring Security
 
+## Содержание
+
+- [Надо ли создавать Bean authenticationManager?](#надо-ли-создавать-bean-authenticationmanager)
+- [JWT token](#jwt-token)
+
 ### Надо ли создавать Bean authenticationManager?
 
 В Spring Security 5 и выше (особенно в Spring Boot 2.7+ и 3.x) с использованием **нового способа конфигурации безопасности на основе `SecurityFilterChain`** — **обычно `AuthenticationManager` создаётся автоматически** из настроек.

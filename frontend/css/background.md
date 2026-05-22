@@ -1,5 +1,11 @@
 # Background
 
+## Содержание
+
+- [Основные свойства](#основные-свойства)
+- [Сокращение background](#сокращение-background)
+- [background-origin и background-clip](#background-origin-и-background-clip)
+
 ## Основные свойства
 
 | Свойство | Что делает | Возможные значения | Значение по умолчанию | Влияет на |

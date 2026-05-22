@@ -1,5 +1,18 @@
 # Hibernate: связи и ключи (типы связей, mappedBy, @Column, @MapsId, @Access, составной ключ, @JoinTable, @OrderBy)
 
+## Содержание
+
+- [Зачем нужен ManyToOne, если есть OneToMany?](#зачем-нужен-manytoone-если-есть-onetomany)
+- [Зачем нужен `mappedBy`?](#зачем-нужен-mappedby)
+- [параметр optional](#параметр-optional)
+- [Основные параметры `@Column`](#основные-параметры-column)
+- [@MapsId](#mapsid)
+- [Для чего нужна аннотация Access?](#для-чего-нужна-аннотация-access)
+- [Составной ключ в hibernate](#составной-ключ-в-hibernate)
+- [Допустимые типы для первичного ключа](#допустимые-типы-для-первичного-ключа)
+- [@JoinTable](#jointable)
+- [Аннотации @OrderBy и @OrderColum](#аннотации-orderby-и-ordercolum)
+
 | Задача | Связь |
 | --- | --- |
 | Пользователь и профиль (1:1) | `@OneToOne` |

@@ -1,5 +1,12 @@
 # Hibernate: маппинг и наследование (@Embeddable, стратегии, @MappedSuperclass, @Enumerated, @ElementCollection)
 
+## Содержание
+
+- [Какие стратегии наследования описаны в JPA?](#какие-стратегии-наследования-описаны-в-jpa)
+- [@MappedSuperclass](#mappedsuperclass)
+- [@Enumerated(EnumType.STRING, EnumType.ORDINA)](#enumeratedenumtypestring-enumtypeordina)
+- [@ElementCollection](#elementcollection)
+
 Класс `@Embeddable` в JPA (и Hibernate) — это способ **встроить один объект в другой**, не создавая отдельную таблицу в БД. Это отличная техника для **группировки связанных полей**, которую можно **переиспользовать** в разных сущностях.
 
 - `@Embeddable` — аннотирует **класс**, поля которого будут "встроены" в таблицу родительской сущности.

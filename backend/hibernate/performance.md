@@ -1,5 +1,14 @@
 # Hibernate: производительность (Transient, кеш, блокировки, N+1, Criteria, Events, @GeneratedValue)
 
+## Содержание
+
+- [Кеширование данных](#кеширование-данных)
+- [Стандартные типы блокировок JPA](#стандартные-типы-блокировок-jpa)
+- [Проблема N+1 Select и пути ее решения](#проблема-n1-select-и-пути-ее-решения)
+- [Criteria API](#criteria-api)
+- [Events and Callbacks (триггеры)](#events-and-callbacks-триггеры)
+- [`@GeneratedValue` , Sequence](#generatedvalue--sequence)
+
 1. `transient` (ключевое слово Java)
 
 ```java

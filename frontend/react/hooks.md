@@ -1,5 +1,12 @@
 # Хуки, hooks
 
+## Содержание
+
+- [Отличие useMemo(), useEffect(), useCallback()](#отличие-usememo-useeffect-usecallback)
+- [Что такое `useDeferredValue`](#что-такое-usedeferredvalue)
+- [🔹 Пример](#-пример)
+  - [🔹 Что здесь происходит:](#-что-здесь-происходит)
+
 ## Отличие useMemo(), useEffect(), useCallback()
 
 ![react-hooks-comparison](../assets/react-hooks-comparison.png)

@@ -1,5 +1,21 @@
 # JS — основы
 
+## Содержание
+
+- [`npm` и `npx`](#npm-и-npx)
+- [Различия let и var](#различия-let-и-var)
+- [ТМЗ — Темпоральная мёртвая зона (Temporal Dead Zone)](#тмз--темпоральная-мёртвая-зона-temporal-dead-zone)
+- [Strict mode](#strict-mode)
+- [Правила и стилистика кода](#правила-и-стилистика-кода)
+- [Типы данных JS](#типы-данных-js)
+- [Особенности работы логических операторов в JS](#особенности-работы-логических-операторов-в-js)
+- [document vs window](#document-vs-window)
+- [Touch Events в JavaScript](#touch-events-в-javascript)
+- [Nullish coalescing (??) и optional chaining (?.)](#nullish-coalescing--и-optional-chaining-)
+- [Живые коллекции в JavaScript (Live Collections)](#живые-коллекции-в-javascript-live-collections)
+- [Tagged template literals](#tagged-template-literals)
+- [Виды импортов в JS](#виды-импортов-в-js)
+
 ## `npm` и `npx`
 
 1. `npm` (Node Package Manager)

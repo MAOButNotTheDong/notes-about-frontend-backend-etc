@@ -1,5 +1,12 @@
 # HTML
 
+## Содержание
+
+- [Отличие window.pageYOffset от window.scrollY](#отличие-windowpageyoffset-от-windowscrolly)
+- [`window.pageYOffset`](#windowpageyoffset)
+- [`window.scrollY`](#windowscrolly)
+- [Как вычислить что пользователь долистал до конца](#как-вычислить-что-пользователь-долистал-до-конца)
+
 ## WEB API
 
 ### Отличие window.pageYOffset от window.scrollY
