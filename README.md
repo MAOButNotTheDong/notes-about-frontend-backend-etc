@@ -35,6 +35,7 @@
 - [Enum vs `as const`](frontend/ts/enum.md)
 - [`void`](frontend/ts/void.md)
 - [`any` vs `unknown`](frontend/ts/any-unknown.md)
+- [tsconfig.json (target, lib, declaration, sourceMap)](frontend/ts/tsconfig.md)
 
 ### React
 
